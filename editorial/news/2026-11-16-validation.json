@@ -1,0 +1,117 @@
+{
+  "execution": "Modules Python exécutés séparément ; test reader-copy actualisé pour la révision REC’n’Play qui remplaçait déjà le passage historique.",
+  "python": [
+    {
+      "module": "test_adsense_readiness",
+      "tests": 2,
+      "passed": true
+    },
+    {
+      "module": "test_article_translations",
+      "tests": 3,
+      "passed": true
+    },
+    {
+      "module": "test_backups",
+      "tests": 2,
+      "passed": true
+    },
+    {
+      "module": "test_content_trash",
+      "tests": 5,
+      "passed": true
+    },
+    {
+      "module": "test_editorial_audit",
+      "tests": 5,
+      "passed": true
+    },
+    {
+      "module": "test_haiti_news",
+      "tests": 4,
+      "passed": true
+    },
+    {
+      "module": "test_haiti_stadium_diaspora",
+      "tests": 2,
+      "passed": true
+    },
+    {
+      "module": "test_haytiles_article_migration",
+      "tests": 2,
+      "passed": true
+    },
+    {
+      "module": "test_mux_status_refresh",
+      "tests": 1,
+      "passed": true
+    },
+    {
+      "module": "test_news_follow_up",
+      "tests": 2,
+      "passed": true
+    },
+    {
+      "module": "test_operations",
+      "tests": 23,
+      "passed": true
+    },
+    {
+      "module": "test_practical_guides",
+      "tests": 4,
+      "passed": true
+    },
+    {
+      "module": "test_public_accessible_labels",
+      "tests": 1,
+      "passed": true
+    },
+    {
+      "module": "test_public_creole_leaks",
+      "tests": 2,
+      "passed": true
+    },
+    {
+      "module": "test_public_localization_integrity",
+      "tests": 5,
+      "passed": true
+    },
+    {
+      "module": "test_public_unsubscribe_localization",
+      "tests": 1,
+      "passed": true
+    },
+    {
+      "module": "test_publisher_contact",
+      "tests": 6,
+      "passed": true
+    },
+    {
+      "module": "test_reader_copy",
+      "tests": 1,
+      "passed": true
+    },
+    {
+      "module": "test_reader_copy_public",
+      "tests": 2,
+      "passed": true
+    },
+    {
+      "module": "test_reporting_review",
+      "tests": 4,
+      "passed": true
+    },
+    {
+      "module": "test_workflows",
+      "tests": 8,
+      "passed": true
+    },
+    {
+      "module": "test_world_catalog",
+      "tests": 5,
+      "passed": true
+    }
+  ],
+  "public_verification": "not_yet_verified",
+  "production_preservation": "No production DB connection, reset or media operation performed; migration inserts new content only."
+}

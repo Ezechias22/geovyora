@@ -9,6 +9,8 @@ from editorial_policy import POLICIES
 
 CHANGES=json.loads((Path(__file__).parent/'editorial/audit/2026-11-10-reader-copy-changes.json').read_text())
 
+FOLLOW_UP={x['article_id']:x['expected'] for x in json.loads((Path(__file__).parent/'editorial/reporting/2026-11-15-follow-up.json').read_text())}
+
 class ReaderCopyPublic(fixtures.Fixture):
     def test_reader_copy_is_applied_in_every_language_without_losing_articles(self):
         for change in CHANGES:
@@ -16,7 +18,12 @@ class ReaderCopyPublic(fixtures.Fixture):
             self.assertEqual(article['status'],'published')
             for locale,edit in change['locales'].items():
                 text=html.unescape(self.c.get('/'+locale+'/article/'+article['slug']).text)
-                self.assertIn(edit['new'],text)
+                current=FOLLOW_UP.get(change['article_id'],{}).get(locale,{})
+                if current and edit['new'] not in current.get(change.get('field','body'),''):
+                    # A subsequent sourced revision supersedes this historical phrase.
+                    self.assertIn(current['body'].split('\n\n')[0].split(' [')[0],text)
+                else:
+                    self.assertIn(edit['new'],text)
                 self.assertNotIn(edit['old'],text)
                 self.assertNotIn('translation-note',text)
         response=self.c.get('/fr/article/khaby-lame-jimo-dijital-ako-975-milyon')
