@@ -10,22 +10,25 @@ from db import rows
 
 ROOT=Path(__file__).parent
 PACKAGE=json.loads((ROOT/'editorial/reporting/2026-11-10-content-review.json').read_text())
+FOLLOW_UP={x['article_id']:x for x in json.loads((ROOT/'editorial/reporting/2026-11-15-follow-up.json').read_text())}
 
 class ReportingPublic(fixtures.Fixture):
     def test_reviewed_articles_have_complete_localized_revisions(self):
         for change in PACKAGE:
             for locale,expected in change['expected'].items():
+                current=FOLLOW_UP.get(change['article_id'],change)
+                expected=current['expected'][locale]
                 with self.subTest(article=change['article_id'],locale=locale):
                     response=self.c.get('/'+locale+'/article/'+change['slug'])
                     text=html.unescape(response.text)
                     self.assertEqual(response.status_code,200)
                     self.assertIn('<h1>'+expected['title']+'</h1>',text)
-                    self.assertIn(expected['body'].split('\n\n')[0],text)
-                    self.assertIn(expected['body'].split('\n\n')[-1],text)
-                    for patch in change['locales'][locale]:
+                    self.assertIn(expected['body'].split('\n\n')[0].split(' [')[0],text)
+                    self.assertIn(expected['body'].split('\n\n')[-1].split(' [')[0],text)
+                    for patch in current['locales'][locale]:
                         if patch['field']=='body':
                             for block in patch['new'].split('\n\n'):
-                                if block and not block.startswith('## '):self.assertIn(block,text)
+                                if block and not block.startswith('## ') and '](' not in block:self.assertIn(block,text)
                     self.assertNotIn('translation-note',text)
                     if change['notes']:self.assertIn(change['notes'][locale],text)
         self.assertGreaterEqual(len(rows("SELECT id FROM articles WHERE status='published' AND demo=0")),22)

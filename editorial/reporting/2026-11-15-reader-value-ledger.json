@@ -1,0 +1,200 @@
+[
+  {
+    "article_id": "geovyora-practical-time",
+    "slug": "diaspora-horaires-evenement-fuseaux-date",
+    "decision": "retained",
+    "review": "Outil et exemple reproductible déjà présents ; conservé sans ajout de remplissage.",
+    "reader_value": "Exemple de conversion réutilisable ; utilité pratique déjà présente.",
+    "next_step": "Conserver ; vérifier les fuseaux si les règles changent.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-practical-quote",
+    "slug": "createurs-calculer-devis-partenariat-droits",
+    "decision": "retained",
+    "review": "Décomposition de devis et calculateur déjà vérifiés ; aucun tarif réel ou expertise juridique inventé.",
+    "reader_value": "Devis décomposé et calculateur ; utilité liée aux choix du créateur.",
+    "next_step": "Conserver ; aucun tarif de marché universel affirmé.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-bresil-signalements-violence-politique-disque-100-20261102",
+    "slug": "bresil-signalements-violence-politique-disque-100",
+    "decision": "revised",
+    "review": "Compléments factuels ou analytiques propres au sujet, détaillés dans le paquet de révision et ses sources.",
+    "reader_value": "Distingue signalements, jours et faits allégués.",
+    "next_step": "Suivi utile : résultats de traitement par autorité ; aucun trouvé dans cette recherche ciblée.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-haiti-aide-75-millions-allocation-distribution-20261102",
+    "slug": "haiti-aide-75-millions-allocation-distribution",
+    "decision": "revised",
+    "review": "Compléments factuels ou analytiques propres au sujet, détaillés dans le paquet de révision et ses sources.",
+    "reader_value": "Distingue allocation, sous-enveloppe et distribution.",
+    "next_step": "Ne pas annoncer de bénéficiaires effectivement servis sans rapport opérationnel.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-journalistes-2-novembre-impunite-information-20261102",
+    "slug": "journalistes-2-novembre-impunite-information",
+    "decision": "revised",
+    "review": "Compléments factuels ou analytiques propres au sujet, détaillés dans le paquet de révision et ses sources.",
+    "reader_value": "Dénominateurs et impunité expliqués ; éclaire la lecture des statistiques.",
+    "next_step": "Une future révision exige de nouvelles données, pas une redatation des mêmes chiffres.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-recife-recnplay-2026-creativite-technologie-20261102",
+    "slug": "recife-recnplay-2026-creativite-technologie",
+    "decision": "revised",
+    "review": "Compléments factuels ou analytiques propres au sujet, détaillés dans le paquet de révision et ses sources.",
+    "reader_value": "Annonce dépassée ; le lecteur avait besoin de savoir ce qui a eu lieu.",
+    "next_step": "Réviser : projets présentés le 13 novembre, maturité des prototypes, limites des résultats.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-climat-emissions-2030-comprendre-alerte-pnue-20261102",
+    "slug": "climat-emissions-2030-comprendre-alerte-pnue",
+    "decision": "revised",
+    "review": "Compléments factuels ou analytiques propres au sujet, détaillés dans le paquet de révision et ses sources.",
+    "reader_value": "Base 100 utile pour comprendre des objectifs relatifs.",
+    "next_step": "Suivi à privilégier : rapport PNUE primaire et décisions ; ne pas transformer objectif en baisse observée.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-bresil-audit-20261102",
+    "slug": "bresil-elections-2026-audits-urnes-4-novembre",
+    "decision": "revised",
+    "review": "Compléments factuels ou analytiques propres au sujet, détaillés dans le paquet de révision et ses sources.",
+    "reader_value": "Sépare transmission, publication et conclusion.",
+    "next_step": "Aucun rapport final effectivement consulté ; conserver le 24 novembre comme repère, pas résultat.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-bresil-cadastro-20261102",
+    "slug": "bresil-registre-electoral-reouverture-3-novembre-2026",
+    "decision": "revised",
+    "review": "Compléments factuels ou analytiques propres au sujet, détaillés dans le paquet de révision et ses sources.",
+    "reader_value": "Distingue demandes et certificat gratuit ; usage concret.",
+    "next_step": "Conserver les liens de démarche ; vérifier les critères individuels auprès du TSE.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-bresil-lula-programmes-20261102",
+    "slug": "bresil-lula-reelection-programmes-sociaux-prochaines-etapes",
+    "decision": "retained",
+    "review": "Déclaration du 1er novembre relue dans le navigateur ; aucun nouveau montant ni droit social déduit de la promesse.",
+    "reader_value": "Promesse politique datée ; valeur limitée sans texte de mise en œuvre.",
+    "next_step": "Aucune hausse ni droit nouveau confirmé ici ; ne pas fabriquer un suivi.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-haiti-sanctions-20261102",
+    "slug": "haiti-sanctions-armes-munitions-application",
+    "decision": "revised",
+    "review": "Compléments factuels ou analytiques propres au sujet, détaillés dans le paquet de révision et ses sources.",
+    "reader_value": "Distingue personnes visées, gel et montants.",
+    "next_step": "Un suivi exige décision ou compte rendu d’exécution daté ; aucun nouveau bilan affirmé.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-haiti-enfants-20261102",
+    "slug": "haiti-enfants-recrutement-gangs-prevention-reinsertion",
+    "decision": "revised",
+    "review": "Compléments factuels ou analytiques propres au sujet, détaillés dans le paquet de révision et ses sources.",
+    "reader_value": "Explique un mécanisme de recrutement avec attribution et protection des enfants.",
+    "next_step": "Ne pas étendre le témoignage attribué à une enquête Geovyora.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-floride-learjet-20261102",
+    "slug": "floride-learjet-1-novembre-faits-enquete",
+    "decision": "revised",
+    "review": "Compléments factuels ou analytiques propres au sujet, détaillés dans le paquet de révision et ses sources.",
+    "reader_value": "Ancien état de situation trop général malgré un dossier NTSB maintenant disponible.",
+    "next_step": "Réviser avec récupération du CVR ; maintenir cause inconnue et prudence sur son exploitabilité.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-salvador-haiti-20261102",
+    "slug": "salvador-haiti-bukele-participation-ce-qui-est-confirme",
+    "decision": "retained",
+    "review": "Chronologie 2023/2026 déjà documentée et distinction contribution/victoire explicite ; sources présidence et ONU relues.",
+    "reader_value": "Distingue offre, contribution et résultat sécuritaire.",
+    "next_step": "Conserver sans nouvelle victoire ni déploiement non documenté.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-haiti-alimentation-20261102",
+    "slug": "haiti-faim-2027-prevision-violence-agriculture",
+    "decision": "revised",
+    "review": "Compléments factuels ou analytiques propres au sujet, détaillés dans le paquet de révision et ses sources.",
+    "reader_value": "Distingue projection, période et aide antérieure.",
+    "next_step": "Suivre IPC/PAM ; aucun nouveau total de couverture calculé à partir de populations différentes.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-haiti-securite-rurale-20261102",
+    "slug": "haiti-insecurite-campagnes-proteger-civils",
+    "decision": "retained",
+    "review": "Période des victimes et localités déjà précisées ; synthèse ONU relue, pas de nouveau bilan territorial affirmé.",
+    "reader_value": "Explique l’impact rural et les limites territoriales du bilan.",
+    "next_step": "Conserver la période ; aucun bilan actuel extrapolé.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-haytiles-2026",
+    "slug": "haytiles-ezechias-toussaint-entrepreneuriat-numerique",
+    "decision": "retained",
+    "review": "Déclaration du fondateur et relation avec la publication déjà explicites ; site et fiche Play consultés, aucune commande ni expérience client simulée.",
+    "reader_value": "Présentation du projet du propriétaire, lien d’intérêt déclaré.",
+    "next_step": "Valeur indépendante plus faible : ne pas ajouter témoignage ni recommandation commerciale fictifs.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-khaby-lame-ai-twin-2026",
+    "slug": "khaby-lame-jimo-dijital-ako-975-milyon",
+    "decision": "revised",
+    "review": "Compléments factuels ou analytiques propres au sujet, détaillés dans le paquet de révision et ses sources.",
+    "reader_value": "Lecture du prix implicite et distinction paiement/valeur annoncée.",
+    "next_step": "Ne pas déduire une fortune personnelle ; tout suivi demande nouveau dépôt SEC.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-wilson-isidor-2026",
+    "slug": "wilson-isidor-deklarasyon-ayiti-repiblik-dominikenn",
+    "decision": "retained",
+    "review": "Déroulé du match, déclaration et procédure déjà séparés ; aucune conclusion disciplinaire nouvelle sans décision consultée.",
+    "reader_value": "Sépare match, déclaration et procédure.",
+    "next_step": "Aucune décision disciplinaire consultée ; ne pas conclure à une sanction ou exonération.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-wyclef-jean-2026",
+    "slug": "wyclef-jean-influence-haitienne-diaspora-fugees",
+    "decision": "retained",
+    "review": "Parcours et annonces distingués ; sources publiques ambassade/AP consultées, passages historiques Reuters/TheGrio attribués sans nouvelle affirmation.",
+    "reader_value": "Contexte culturel et responsabilité publique ; erreur de chronologie retrouvée.",
+    "next_step": "Corriger la date de la déclaration de janvier 2010, tout en conservant la date du reportage de 2011.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-mrbeast-2026",
+    "slug": "mrbeast-youtube-beast-land-influence-mondiale",
+    "decision": "retained",
+    "review": "Marque, philanthropie et allégations distinguées ; sources AP consultées, réponse des sociétés conservée, aucun résultat judiciaire inventé.",
+    "reader_value": "Parc, philanthropie et allégations séparés.",
+    "next_step": "Deux Reuters relus, CARU primaire recoupé ; réponse préservée ; aucun jugement ou horaire actuel déduit.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  },
+  {
+    "article_id": "geovyora-ariana-2026-editorial",
+    "slug": "ariana-lafond-tiktok-scene-internationale",
+    "decision": "revised",
+    "review": "Compléments factuels ou analytiques propres au sujet, détaillés dans le paquet de révision et ses sources.",
+    "reader_value": "Reconnaissance médiatique attribuée, compteurs retirés.",
+    "next_step": "Conserver la photo et la correction ; droits photographiques toujours non certifiés.",
+    "review_scope": "Évaluation éditoriale ; relecture complète des sources limitée aux pièces nommées dans le registre du 15 novembre."
+  }
+]

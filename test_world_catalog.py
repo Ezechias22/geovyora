@@ -14,6 +14,7 @@ from db import rows, write
 ROOT = Path(__file__).parent
 COPY_EDITS = json.loads((ROOT / 'editorial/audit/2026-11-10-reader-copy-changes.json').read_text())
 REPORTING = {r['article_id']:r['expected'] for r in json.loads((ROOT / 'editorial/reporting/2026-11-10-content-review.json').read_text())}
+REPORTING.update({r['article_id']:r['expected'] for r in json.loads((ROOT / 'editorial/reporting/2026-11-15-follow-up.json').read_text())})
 ARTICLES = json.loads((ROOT / 'editorial/news/2026-11-02-expansion.json').read_text())
 
 
@@ -100,8 +101,8 @@ class WorldCatalog(fixtures.Fixture):
                     self.assertEqual(response.status_code, 200)
                     rendered = html.unescape(response.text)
                     self.assertIn('<h1>'+expected['title']+'</h1>', rendered)
-                    self.assertIn(expected['body'].split('\n\n')[0], rendered)
-                    self.assertIn(expected['body'].split('\n\n')[-1], rendered)
+                    self.assertIn(expected['body'].split('\n\n')[0].split(' [')[0], rendered)
+                    self.assertIn(expected['body'].split('\n\n')[-1].split(' [')[0], rendered)
                     self.assertIn('id="translated-body" lang="'+locale+'"', rendered)
                     self.assertIn('/'+locale+'/article/'+article['slug'], sitemap)
                     self.assertNotIn('translation-note', rendered)

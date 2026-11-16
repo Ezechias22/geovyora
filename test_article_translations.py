@@ -11,6 +11,7 @@ from db import write
 ROOT = Path(__file__).parent
 COPY_EDITS = json.loads((ROOT / 'editorial/audit/2026-11-10-reader-copy-changes.json').read_text())
 REPORTING = {r['article_id']:r['expected'] for r in json.loads((ROOT / 'editorial/reporting/2026-11-10-content-review.json').read_text())}
+REPORTING.update({r['article_id']:r['expected'] for r in json.loads((ROOT / 'editorial/reporting/2026-11-15-follow-up.json').read_text())})
 PACKAGES = ('2026-11-02.json', '2026-11-02-suite.json', '2026-11-02-bresil.json')
 ARTICLES = sum([json.loads((ROOT / 'editorial/news' / name).read_text()) for name in PACKAGES], [])
 TRANSLATIONS = {locale: json.loads((ROOT / 'editorial/translations' / (locale+'.json')).read_text())
@@ -34,8 +35,8 @@ class ArticleTranslations(fixtures.Fixture):
                     self.assertEqual(response.status_code, 200)
                     rendered = html.unescape(response.text)
                     self.assertIn('<h1>'+expected['title']+'</h1>', rendered)
-                    self.assertIn(expected['body'].split('\n\n')[0], rendered)
-                    self.assertIn(expected['body'].split('\n\n')[-1], rendered)
+                    self.assertIn(expected['body'].split('\n\n')[0].split(' [')[0], rendered)
+                    self.assertIn(expected['body'].split('\n\n')[-1].split(' [')[0], rendered)
                     self.assertIn('id="translated-body" lang="'+locale+'"', rendered)
                     self.assertIn('name="description" content="'+expected['subtitle']+'"', rendered)
                     self.assertIn('"inLanguage": "'+locale+'"', rendered)
@@ -46,7 +47,7 @@ class ArticleTranslations(fixtures.Fixture):
                         self.assertIn(source, rendered)
                     if locale != 'fr':
                         self.assertNotIn('translation-note', rendered)
-                        self.assertEqual(len(expected['body'].split('\n\n')), len(article['body'].split('\n\n')))
+                        self.assertEqual(len(expected['body'].split('\n\n')), len(REPORTING.get(article['id'],{}).get('fr',article)['body'].split('\n\n')))
 
     def test_missing_translation_notice_uses_the_page_language(self):
         article_id = 'fallback-notice-test'

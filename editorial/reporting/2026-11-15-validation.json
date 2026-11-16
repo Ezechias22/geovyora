@@ -1,0 +1,113 @@
+{
+  "execution": "Chaque module Python lancé dans un processus séparé.",
+  "python": [
+    {
+      "module": "test_adsense_readiness",
+      "tests": 2,
+      "passed": true
+    },
+    {
+      "module": "test_article_translations",
+      "tests": 3,
+      "passed": true
+    },
+    {
+      "module": "test_backups",
+      "tests": 2,
+      "passed": true
+    },
+    {
+      "module": "test_content_trash",
+      "tests": 5,
+      "passed": true
+    },
+    {
+      "module": "test_editorial_audit",
+      "tests": 5,
+      "passed": true
+    },
+    {
+      "module": "test_haiti_news",
+      "tests": 4,
+      "passed": true
+    },
+    {
+      "module": "test_haytiles_article_migration",
+      "tests": 2,
+      "passed": true
+    },
+    {
+      "module": "test_mux_status_refresh",
+      "tests": 1,
+      "passed": true
+    },
+    {
+      "module": "test_news_follow_up",
+      "tests": 2,
+      "passed": true
+    },
+    {
+      "module": "test_operations",
+      "tests": 23,
+      "passed": true
+    },
+    {
+      "module": "test_practical_guides",
+      "tests": 4,
+      "passed": true
+    },
+    {
+      "module": "test_public_accessible_labels",
+      "tests": 1,
+      "passed": true
+    },
+    {
+      "module": "test_public_creole_leaks",
+      "tests": 2,
+      "passed": true
+    },
+    {
+      "module": "test_public_localization_integrity",
+      "tests": 5,
+      "passed": true
+    },
+    {
+      "module": "test_public_unsubscribe_localization",
+      "tests": 1,
+      "passed": true
+    },
+    {
+      "module": "test_publisher_contact",
+      "tests": 6,
+      "passed": true
+    },
+    {
+      "module": "test_reader_copy",
+      "tests": 1,
+      "passed": true
+    },
+    {
+      "module": "test_reader_copy_public",
+      "tests": 2,
+      "passed": true
+    },
+    {
+      "module": "test_reporting_review",
+      "tests": 4,
+      "passed": true
+    },
+    {
+      "module": "test_workflows",
+      "tests": 8,
+      "passed": true
+    },
+    {
+      "module": "test_world_catalog",
+      "tests": 5,
+      "passed": true
+    }
+  ],
+  "javascript": "node --test test_practical_tools.js : succès",
+  "public_verification": "pending_network_access",
+  "public_network_observation": "CONNECT tunnel rejected by managed proxy: HTTP 403. Not evidence of a public site outage."
+}

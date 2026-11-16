@@ -1,0 +1,75 @@
+{
+  "scope": "Reconciliation des huit échecs du contrôle précédent ; accès au texte et vérification factuelle distingués.",
+  "previous_failures": [
+    {
+      "url": "https://thegrio.com/2012/10/15/wyclef-jeans-charity-yele-haiti-shuts-down-amid-financial-scandal/",
+      "previous_status": "HTTP Error 403: Forbidden",
+      "status": "not_revalidated",
+      "detail": "TheGrio : HTTP 403"
+    },
+    {
+      "url": "https://www.reuters.com/article/lifestyle/rapper-wyclef-jean-to-be-haitis-roving-ambassador-idUSN03411270/",
+      "previous_status": "HTTP Error 401: Unauthorized",
+      "status": "not_revalidated",
+      "detail": "Reuters : URL inaccessible"
+    },
+    {
+      "url": "https://www.reuters.com/article/lifestyle/wyclef-jean-squandered-haitian-relief-funds-report-idUSTRE7AQ0T2/",
+      "previous_status": "HTTP Error 401: Unauthorized",
+      "status": "text_reread_2026-11-15",
+      "detail": "Article de novembre 2011 relu : la déclaration citée remonte à janvier 2010 ; correction dans quatre langues."
+    },
+    {
+      "url": "https://www.reuters.com/business/finance/new-money-advice-wyclef-jean-just-dropped-its-rap-2024-02-26/",
+      "previous_status": "HTTP Error 401: Unauthorized",
+      "status": "text_reread_2026-11-15",
+      "detail": "Texte relu : chiffres historiques attribués au 26 février 2024 ; aucun compteur actuel déduit."
+    },
+    {
+      "url": "https://www.reuters.com/business/media-telecom/mrbeast-chocolate-ads-were-misleading-us-childrens-watchdog-group-says-2025-09-18/",
+      "previous_status": "HTTP Error 401: Unauthorized",
+      "status": "text_reread_2026-11-15",
+      "detail": "Texte relu et recoupé avec la décision CARU du 18 septembre 2025 ; réponse des sociétés conservée."
+    },
+    {
+      "url": "https://www.reuters.com/business/media-telecom/worlds-top-youtuber-mrbeast-launches-saudi-theme-park-2025-11-13/",
+      "previous_status": "HTTP Error 401: Unauthorized",
+      "status": "text_reread_2026-11-15",
+      "detail": "Texte relu : ouverture du 13 novembre 2025 ; ne prouve pas les conditions de visite actuelles."
+    },
+    {
+      "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Novembro/tres-devem-encaminhar-ao-tse-relatorios-de-auditoria-das-urnas-eletronicas-ate-4-de-novembro",
+      "previous_status": 204,
+      "status": "resolved_in_prior_browser_review",
+      "detail": "Texte déjà relu dans Chromium le 10 novembre ; ne reste pas dans la liste non revalidée."
+    },
+    {
+      "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/da-eleicao-a-diplomacao-entenda-as-etapas-ate-a-posse-dos-eleitos-238683",
+      "previous_status": 204,
+      "status": "not_revalidated",
+      "detail": "TSE : réponse vide, aucune ligne lisible"
+    }
+  ],
+  "additional_access_limit": {
+    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/recnplay-2026-sera-palco-de-tecnologia-e-criatividade-em-recife",
+    "status": "timeout_2026-11-15",
+    "detail": "Annonce historique conservée ; nouveau suivi fondé sur le site officiel et son compte rendu du 13 novembre."
+  },
+  "new_primary_sources": [
+    {
+      "url": "https://www.ntsb.gov/Investigations/Pages/ERA27MA026.aspx",
+      "document_date": "2026-11-09",
+      "finding": "CVR récupéré ; évaluation au laboratoire ; investigation ongoing."
+    },
+    {
+      "url": "https://recnplay.pe/da-sala-de-aula-ao-mercado-estudantes-da-ufpe-apresentam-pitches-no-recnplay-2026/",
+      "event_date": "2026-11-13",
+      "finding": "Présentations UFPE ; prototypes en test ; source organisateur, aucun résultat commercial vérifié."
+    },
+    {
+      "url": "https://bbbprograms.org/media/newsroom/decisions/mrbeast-feastables",
+      "document_date": "2025-09-18",
+      "finding": "Autorégulation CARU et réponse des sociétés ; pas une condamnation judiciaire."
+    }
+  ]
+}
