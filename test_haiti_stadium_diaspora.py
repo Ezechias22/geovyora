@@ -6,9 +6,10 @@ import sqlite3
 import unittest
 from pathlib import Path
 import test_workflows as fixtures
-from db import one
+from db import one, rows
 ROOT=Path(__file__).parent
 PACKAGE=json.loads((ROOT/'editorial/news/2026-11-16-haiti-stadium-diaspora.json').read_text())
+FINAL={x['article_id']:x['expected'] for x in json.loads((ROOT/'editorial/reporting/2026-11-16-public-wording.json').read_text())}
 class StadiumNews(fixtures.Fixture):
     def test_news_and_opinion_have_complete_versions_and_distinct_authorship(self):
         for article in PACKAGE:
@@ -17,7 +18,7 @@ class StadiumNews(fixtures.Fixture):
             self.assertEqual(record['image'],'')
             self.assertEqual(record['sources'],'')
             for locale in ('fr','en','pt-BR','es'):
-                data=article if locale=='fr' else article['translations'][locale]
+                data=FINAL.get(article['id'],{}).get(locale,article if locale=='fr' else article['translations'][locale])
                 if locale!='fr':
                     tr=one("SELECT data FROM translations WHERE target_type='article' AND target_id=? AND version=? AND locale=?",(article['id'],record['updated_at'],locale))
                     self.assertEqual(json.loads(tr['data'])['body'],data['body'])
@@ -27,8 +28,27 @@ class StadiumNews(fixtures.Fixture):
                 self.assertIn('<h1>'+data['title']+'</h1>',text)
                 self.assertIn(data['body'].split('\n\n')[-1],text)
                 self.assertNotIn('translation-note',text)
+                self.assertNotRegex(text,r'\b(?:AI|IA)\b')
                 self.assertIn('/'+locale+'/article/'+article['slug'],self.c.get('/sitemap.xml').text)
                 self.assertIn(article['slug'],self.c.get('/'+locale+'/world').text)
+    def test_public_pages_do_not_describe_the_publication_as_ai_generated(self):
+        from html.parser import HTMLParser
+        class VisibleText(HTMLParser):
+            def __init__(self):
+                super().__init__();self.parts=[]
+            def handle_data(self,data):
+                self.parts.append(data)
+        articles=rows("SELECT slug FROM articles WHERE status='published' AND demo=0")
+        for locale in ('fr','en','pt-BR','es'):
+            paths=['/'+locale+'/'+page for page in ('','world','about','editorial','contact','submit-news')]
+            paths.extend('/'+locale+'/article/'+a['slug'] for a in articles)
+            for path in paths:
+                with self.subTest(path=path):
+                    response=self.c.get(path)
+                    self.assertEqual(response.status_code,200)
+                    parser=VisibleText();parser.feed(response.text)
+                    self.assertNotRegex(' '.join(parser.parts),r'\b(?:AI|IA)\b')
+
 class StadiumMigration(unittest.TestCase):
     def test_repeat_publication_preserves_deleted_article_and_owner_translation(self):
         spec=importlib.util.spec_from_file_location('stadium_news',ROOT/'migrations/030_haiti_stadium_diaspora.py')

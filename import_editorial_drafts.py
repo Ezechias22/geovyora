@@ -29,7 +29,7 @@ def import_drafts():
                 "INSERT INTO articles(id,slug,title,subtitle,body,category,region,author,locale,status,created_at,updated_at) "
                 "VALUES (?,?,?,?,?,'Teknoloji','world','Geovyora','fr','draft',?,?) ON CONFLICT DO NOTHING"
             ), ('geovyora-guide-'+slug, slug, title[2:], subtitle,
-                body.strip()+'\n\nNote de préparation : texte rédigé avec une assistance IA, à relire avant publication.', stamp, stamp))
+                body.strip()+'\n\nNote de préparation : brouillon à relire avant publication.', stamp, stamp))
             print(('Imported draft: ' if result.rowcount else 'Preserved existing record: ')+slug)
 
 
