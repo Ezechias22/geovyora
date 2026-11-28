@@ -1,0 +1,55 @@
+{
+  "review_date": "2026-11-27",
+  "application_commit": "30b51aeb624f580c1d47ef0a9794d8c021958c7a",
+  "repository_main_push": "confirmed",
+  "existing_deployment": "Render; no new hosting or production database reset",
+  "deployment_completion": "not_confirmed",
+  "new_localized_versions_confirmed_publicly": 0,
+  "before_publication": {
+    "french_articles_read": 24,
+    "method": "web service extracted text; not direct HTTP/browser certification"
+  },
+  "after_publication": {
+    "browser": {
+      "url": "https://geovyora.com/fr/world",
+      "result": "net::ERR_TUNNEL_CONNECTION_FAILED",
+      "site_outage_established": false
+    },
+    "web_service": [
+      {
+        "url": "https://geovyora.com/fr/article/floride-learjet-1-novembre-faits-enquete",
+        "method": "click from French world page",
+        "result": "readable but old title/body; new revision not confirmed"
+      },
+      {
+        "url": "https://geovyora.com/fr/article/haiti-sylvio-cator-reprise-stade-soutien-bukele-miami",
+        "method": "click from French world page",
+        "result": "readable but old provenance and no new return-match paragraph; new revision not confirmed"
+      },
+      {
+        "url": "https://geovyora.com/es/world",
+        "result": "returned crawl labelled last week, 22 articles; freshness not established"
+      },
+      {
+        "paths": "Learjet article direct URL in fr/en/pt-BR/es",
+        "result": "not accessible via web service"
+      },
+      {
+        "paths": "world with review=20261127 in fr/en/pt-BR/es",
+        "result": "not accessible via web service"
+      }
+    ],
+    "github_commit_statuses": [],
+    "network_settings_change": "request did not complete; no settings changed"
+  },
+  "remaining_checks": [
+    "Confirm existing Render deployment completed for application commit.",
+    "Find new title and full new paragraphs, visible updated date and current translations in 60 revised localized versions.",
+    "Verify unchanged Ariana photo and reader-facing layout in a browser once access is available."
+  ],
+  "adsense": {
+    "approval_guaranteed": false,
+    "reapplication_recommended_now": false,
+    "reason": "Public rollout is unconfirmed; original reporting evidence and references with stated verification limits remain."
+  }
+}
