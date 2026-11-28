@@ -1,0 +1,144 @@
+{
+  "python": {
+    "separate_module_processes": true,
+    "modules": [
+      {
+        "module": "test_adsense_readiness",
+        "exit_code": 0,
+        "tests": 2
+      },
+      {
+        "module": "test_article_translations",
+        "exit_code": 0,
+        "tests": 3
+      },
+      {
+        "module": "test_backups",
+        "exit_code": 0,
+        "tests": 2
+      },
+      {
+        "module": "test_content_trash",
+        "exit_code": 0,
+        "tests": 5
+      },
+      {
+        "module": "test_editorial_audit",
+        "exit_code": 0,
+        "tests": 5
+      },
+      {
+        "module": "test_editorial_deep_review",
+        "exit_code": 0,
+        "tests": 3
+      },
+      {
+        "module": "test_haiti_news",
+        "exit_code": 0,
+        "tests": 4
+      },
+      {
+        "module": "test_haiti_stadium_diaspora",
+        "exit_code": 0,
+        "tests": 3
+      },
+      {
+        "module": "test_haytiles_article_migration",
+        "exit_code": 0,
+        "tests": 2
+      },
+      {
+        "module": "test_mux_status_refresh",
+        "exit_code": 0,
+        "tests": 1
+      },
+      {
+        "module": "test_news_follow_up",
+        "exit_code": 0,
+        "tests": 2
+      },
+      {
+        "module": "test_operations",
+        "exit_code": 0,
+        "tests": 23
+      },
+      {
+        "module": "test_practical_guides",
+        "exit_code": 0,
+        "tests": 4
+      },
+      {
+        "module": "test_public_accessible_labels",
+        "exit_code": 0,
+        "tests": 1
+      },
+      {
+        "module": "test_public_creole_leaks",
+        "exit_code": 0,
+        "tests": 2
+      },
+      {
+        "module": "test_public_localization_integrity",
+        "exit_code": 0,
+        "tests": 5
+      },
+      {
+        "module": "test_public_unsubscribe_localization",
+        "exit_code": 0,
+        "tests": 1
+      },
+      {
+        "module": "test_publisher_contact",
+        "exit_code": 0,
+        "tests": 6
+      },
+      {
+        "module": "test_reader_copy",
+        "exit_code": 0,
+        "tests": 1
+      },
+      {
+        "module": "test_reader_copy_public",
+        "exit_code": 0,
+        "tests": 2
+      },
+      {
+        "module": "test_reporting_review",
+        "exit_code": 0,
+        "tests": 4
+      },
+      {
+        "module": "test_workflows",
+        "exit_code": 0,
+        "tests": 8
+      },
+      {
+        "module": "test_world_catalog",
+        "exit_code": 0,
+        "tests": 5
+      }
+    ],
+    "total_tests": 94
+  },
+  "javascript": {
+    "command": "node --test test_practical_tools.js",
+    "tests": 1,
+    "passed": true
+  },
+  "preserved": {
+    "published_article_count": 24,
+    "production_database_reset": false,
+    "photos_changed": false,
+    "ariana_image_rights_verified": false
+  },
+  "revision_package": {
+    "articles": 15,
+    "locales": [
+      "fr",
+      "en",
+      "pt-BR",
+      "es"
+    ],
+    "versions": 60
+  }
+}

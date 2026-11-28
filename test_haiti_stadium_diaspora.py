@@ -10,6 +10,8 @@ from db import one, rows
 ROOT=Path(__file__).parent
 PACKAGE=json.loads((ROOT/'editorial/news/2026-11-16-haiti-stadium-diaspora.json').read_text())
 FINAL={x['article_id']:x['expected'] for x in json.loads((ROOT/'editorial/reporting/2026-11-16-public-wording.json').read_text())}
+FINAL.update({x['article_id']:x['expected'] for x in json.loads((ROOT/'editorial/reporting/2026-11-27-deep-review.json').read_text())})
+
 class StadiumNews(fixtures.Fixture):
     def test_news_and_opinion_have_complete_versions_and_distinct_authorship(self):
         for article in PACKAGE:

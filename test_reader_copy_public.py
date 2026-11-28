@@ -11,6 +11,8 @@ CHANGES=json.loads((Path(__file__).parent/'editorial/audit/2026-11-10-reader-cop
 
 FOLLOW_UP={x['article_id']:x['expected'] for x in json.loads((Path(__file__).parent/'editorial/reporting/2026-11-15-follow-up.json').read_text())}
 
+FOLLOW_UP.update({x['article_id']:x['expected'] for x in json.loads((Path(__file__).parent/'editorial/reporting/2026-11-27-deep-review.json').read_text())})
+
 class ReaderCopyPublic(fixtures.Fixture):
     def test_reader_copy_is_applied_in_every_language_without_losing_articles(self):
         for change in CHANGES:

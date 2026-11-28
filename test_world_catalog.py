@@ -15,6 +15,7 @@ ROOT = Path(__file__).parent
 COPY_EDITS = json.loads((ROOT / 'editorial/audit/2026-11-10-reader-copy-changes.json').read_text())
 REPORTING = {r['article_id']:r['expected'] for r in json.loads((ROOT / 'editorial/reporting/2026-11-10-content-review.json').read_text())}
 REPORTING.update({r['article_id']:r['expected'] for r in json.loads((ROOT / 'editorial/reporting/2026-11-15-follow-up.json').read_text())})
+REPORTING.update({r['article_id']:r['expected'] for r in json.loads((ROOT / 'editorial/reporting/2026-11-27-deep-review.json').read_text())})
 ARTICLES = json.loads((ROOT / 'editorial/news/2026-11-02-expansion.json').read_text())
 
 

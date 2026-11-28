@@ -12,6 +12,8 @@ ROOT=Path(__file__).parent
 PACKAGE=json.loads((ROOT/'editorial/reporting/2026-11-10-content-review.json').read_text())
 FOLLOW_UP={x['article_id']:x for x in json.loads((ROOT/'editorial/reporting/2026-11-15-follow-up.json').read_text())}
 
+FOLLOW_UP.update({x['article_id']:x for x in json.loads((ROOT/'editorial/reporting/2026-11-27-deep-review.json').read_text())})
+
 class ReportingPublic(fixtures.Fixture):
     def test_reviewed_articles_have_complete_localized_revisions(self):
         for change in PACKAGE:

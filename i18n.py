@@ -48,6 +48,12 @@ LANGUAGE_NAMES={
  'pt-BR':{'fr':'francês','en':'inglês','pt-BR':'português (Brasil)','es':'espanhol'},
  'es':{'fr':'francés','en':'inglés','pt-BR':'portugués (Brasil)','es':'español'},
 }
+KEYS.append('updated_on')
+VALUES['fr'].append('Mis à jour le')
+VALUES['en'].append('Updated on')
+VALUES['pt-BR'].append('Atualizado em')
+VALUES['es'].append('Actualizado el')
+
 def labels(locale): return dict(zip(KEYS,VALUES.get(locale,VALUES['en'])))
 
 # Public accountability and documentary context, explicitly localized on the server.

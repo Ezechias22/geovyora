@@ -8,12 +8,15 @@ import test_workflows as fixtures
 from db import one, rows
 ROOT=Path(__file__).parent
 PACKAGE=json.loads((ROOT/'editorial/reporting/2026-11-15-follow-up.json').read_text())
+FINAL={x['article_id']:x['expected'] for x in json.loads((ROOT/'editorial/reporting/2026-11-27-deep-review.json').read_text())}
+
 class NewsFollowUp(fixtures.Fixture):
     def test_all_four_versions_publish_the_expected_content(self):
         for change in PACKAGE:
             article=one('SELECT * FROM articles WHERE id=?',(change['article_id'],))
-            self.assertEqual(article['body'],change['expected']['fr']['body'])
-            for locale,expected in change['expected'].items():
+            current=FINAL.get(change['article_id'],change['expected'])
+            self.assertEqual(article['body'],current['fr']['body'])
+            for locale,expected in current.items():
                 with self.subTest(article=article['id'],locale=locale):
                     if locale!='fr':
                         tr=one("SELECT data FROM translations WHERE target_type='article' AND target_id=? AND version=? AND locale=?",(article['id'],article['updated_at'],locale))
